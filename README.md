@@ -1,5 +1,7 @@
 # DocFind
 
+[![CI](https://github.com/weide0619/docfind/actions/workflows/ci.yml/badge.svg)](https://github.com/weide0619/docfind/actions/workflows/ci.yml)
+
 Find the page, spreadsheet cell or receipt line that answers a question across an English, Chinese and Malay shared drive. The index, OCR model and preview stay on the local machine.
 
 ![From a PDF hit to the underlying evidence](docs/demo.gif)
