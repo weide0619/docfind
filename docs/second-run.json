@@ -1,0 +1,94 @@
+{
+  "system": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "logical_cpus": 12,
+  "runs": [
+    {
+      "documents": 1000,
+      "questions": 70,
+      "recall5": 0.9857142857142858,
+      "mrr": 0.9857142857142858,
+      "location_accuracy": 0.9857142857142858,
+      "cer": 0.0,
+      "wer": 0.0,
+      "ocr_char_errors": 0,
+      "ocr_chars": 490,
+      "ocr_word_errors": 0,
+      "ocr_words": 80,
+      "index_seconds": 11.67,
+      "docs_per_second": 85.68,
+      "database_bytes": 1314816,
+      "peak_rss_bytes": 479956992,
+      "cold_ms": [
+        1.929,
+        2.535,
+        9.17
+      ],
+      "hot_ms": [
+        0.34,
+        0.645,
+        4.103
+      ],
+      "update_ms": 8.66,
+      "freshness_ms": 1092.94
+    },
+    {
+      "documents": 5000,
+      "questions": 70,
+      "recall5": 0.9857142857142858,
+      "mrr": 0.9857142857142858,
+      "location_accuracy": 0.9857142857142858,
+      "cer": 0.0,
+      "wer": 0.0,
+      "ocr_char_errors": 0,
+      "ocr_chars": 490,
+      "ocr_word_errors": 0,
+      "ocr_words": 80,
+      "index_seconds": 17.37,
+      "docs_per_second": 287.86,
+      "database_bytes": 5632000,
+      "peak_rss_bytes": 476958720,
+      "cold_ms": [
+        1.626,
+        2.365,
+        45.676
+      ],
+      "hot_ms": [
+        0.308,
+        0.641,
+        32.117
+      ],
+      "update_ms": 6.72,
+      "freshness_ms": 1078.52
+    },
+    {
+      "documents": 10000,
+      "questions": 70,
+      "recall5": 0.9857142857142858,
+      "mrr": 0.9857142857142858,
+      "location_accuracy": 0.9857142857142858,
+      "cer": 0.0,
+      "wer": 0.0,
+      "ocr_char_errors": 0,
+      "ocr_chars": 490,
+      "ocr_word_errors": 0,
+      "ocr_words": 80,
+      "index_seconds": 20.68,
+      "docs_per_second": 483.52,
+      "database_bytes": 11055104,
+      "peak_rss_bytes": 477097984,
+      "cold_ms": [
+        1.085,
+        1.598,
+        51.125
+      ],
+      "hot_ms": [
+        0.182,
+        0.483,
+        54.862
+      ],
+      "update_ms": 6.5,
+      "freshness_ms": 1071.51
+    }
+  ]
+}

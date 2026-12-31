@@ -1,0 +1,94 @@
+{
+  "system": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "logical_cpus": 12,
+  "runs": [
+    {
+      "documents": 1000,
+      "questions": 60,
+      "recall5": 1.0,
+      "mrr": 1.0,
+      "location_accuracy": 1.0,
+      "cer": 0.0653061224489796,
+      "wer": 0.8,
+      "ocr_char_errors": 32,
+      "ocr_chars": 490,
+      "ocr_word_errors": 64,
+      "ocr_words": 80,
+      "index_seconds": 10.36,
+      "docs_per_second": 96.5,
+      "database_bytes": 1306624,
+      "peak_rss_bytes": 471756800,
+      "cold_ms": [
+        1.617,
+        2.021,
+        2.546
+      ],
+      "hot_ms": [
+        0.276,
+        0.509,
+        0.618
+      ],
+      "update_ms": 7.42,
+      "freshness_ms": 1078.68
+    },
+    {
+      "documents": 5000,
+      "questions": 60,
+      "recall5": 1.0,
+      "mrr": 1.0,
+      "location_accuracy": 1.0,
+      "cer": 0.0653061224489796,
+      "wer": 0.8,
+      "ocr_char_errors": 32,
+      "ocr_chars": 490,
+      "ocr_word_errors": 64,
+      "ocr_words": 80,
+      "index_seconds": 15.53,
+      "docs_per_second": 322.0,
+      "database_bytes": 5611520,
+      "peak_rss_bytes": 470478848,
+      "cold_ms": [
+        1.321,
+        1.863,
+        2.146
+      ],
+      "hot_ms": [
+        0.248,
+        0.423,
+        0.549
+      ],
+      "update_ms": 5.99,
+      "freshness_ms": 1083.02
+    },
+    {
+      "documents": 10000,
+      "questions": 60,
+      "recall5": 1.0,
+      "mrr": 1.0,
+      "location_accuracy": 1.0,
+      "cer": 0.0653061224489796,
+      "wer": 0.8,
+      "ocr_char_errors": 32,
+      "ocr_chars": 490,
+      "ocr_word_errors": 64,
+      "ocr_words": 80,
+      "index_seconds": 23.13,
+      "docs_per_second": 432.38,
+      "database_bytes": 11034624,
+      "peak_rss_bytes": 471785472,
+      "cold_ms": [
+        1.794,
+        2.303,
+        2.829
+      ],
+      "hot_ms": [
+        0.312,
+        0.543,
+        0.714
+      ],
+      "update_ms": 6.83,
+      "freshness_ms": 1082.35
+    }
+  ]
+}

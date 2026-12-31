@@ -1,0 +1,542 @@
+[
+  {
+    "query": "INV-2026-041",
+    "file": "Engineering/Service manual 40.pdf",
+    "label": "Page 17",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-042",
+    "file": "Engineering/Service manual 41.pdf",
+    "label": "Page 16",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-043",
+    "file": "Engineering/Service manual 42.pdf",
+    "label": "Page 15",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-044",
+    "file": "Engineering/Service manual 43.pdf",
+    "label": "Page 14",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-045",
+    "file": "Engineering/Service manual 44.pdf",
+    "label": "Page 13",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-046",
+    "file": "Engineering/Service manual 45.pdf",
+    "label": "Page 12",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-047",
+    "file": "Engineering/Service manual 46.pdf",
+    "label": "Page 11",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-048",
+    "file": "Engineering/Service manual 47.pdf",
+    "label": "Page 10",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-049",
+    "file": "Engineering/Service manual 48.pdf",
+    "label": "Page 9",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "INV-2026-050",
+    "file": "Engineering/Service manual 49.pdf",
+    "label": "Page 8",
+    "kind": "pdf",
+    "reference": null
+  },
+  {
+    "query": "AX-850-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B42",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-851-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B43",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-852-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B44",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-853-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B45",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-854-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B46",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-855-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B47",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-856-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B48",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-857-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B49",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-858-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B50",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "AX-859-B",
+    "file": "Operations/Parts register.xlsx",
+    "label": "Sheet3!B51",
+    "kind": "xlsx",
+    "reference": null
+  },
+  {
+    "query": "空调保养",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 1",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "采购清单",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 2",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "库存盘点",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 3",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "交货验收",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 4",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "供应商管理",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 5",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "温度记录",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 6",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "设备故障",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 7",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "仓库调拨",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 8",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "质量控制",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 9",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "维修手册",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 10",
+    "kind": "zh",
+    "reference": null
+  },
+  {
+    "query": "penyelenggaraan",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 1",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "penyaman udara",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 2",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "nombor pesanan",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 3",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "pembekal",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 4",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "penghantaran",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 5",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "peralatan",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 6",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "pemeriksaan",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 7",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "gudang",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 8",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "pembelian",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 9",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "jualan",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 10",
+    "kind": "ms",
+    "reference": null
+  },
+  {
+    "query": "compressor warranty",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 1",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "daily maintenance",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 2",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "calibration schedule",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 3",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "purchase approval",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 4",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "delivery note",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 5",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "field inspection",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 6",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "tool inventory",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 7",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "shipping manifest",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 8",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "replacement parts",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 9",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "invoice register",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 10",
+    "kind": "en",
+    "reference": null
+  },
+  {
+    "query": "71020",
+    "file": "Receipts/Depot voucher 01.png",
+    "label": "Scan",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71020",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71021",
+    "file": "Receipts/Depot voucher 02.png",
+    "label": "Scan",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71021",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71022",
+    "file": "Receipts/Depot voucher 03.png",
+    "label": "Scan",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71022",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71023",
+    "file": "Receipts/Depot voucher 04.png",
+    "label": "Scan",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71023",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71024",
+    "file": "Receipts/Depot voucher 05.png",
+    "label": "Scan",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71024",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71025",
+    "file": "Receipts/Depot voucher 06.png",
+    "label": "Scan",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71025",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71026",
+    "file": "Receipts/Depot voucher 07.png",
+    "label": "Scan",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71026",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71027",
+    "file": "Receipts/Depot voucher 08.png",
+    "label": "Scan",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71027",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71028",
+    "file": "Receipts/Depot voucher 09.pdf",
+    "label": "Page 1",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71028",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "71029",
+    "file": "Receipts/Depot voucher 10.pdf",
+    "label": "Page 1",
+    "kind": "ocr",
+    "reference": [
+      "NORTH DEPOT",
+      "RECEIPT 71029",
+      "AIR FILTER",
+      "TOTAL 125.00"
+    ]
+  },
+  {
+    "query": "maintenance",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 2",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "inspection",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 6",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "purchase",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 4",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "register",
+    "file": "Purchasing/EN team notes.docx",
+    "label": "Paragraph 10",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "采购",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 2",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "交货",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 4",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "仓库",
+    "file": "Purchasing/ZH team notes.docx",
+    "label": "Paragraph 8",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "penyaman",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 2",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "pesanan",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 3",
+    "kind": "partial",
+    "reference": null
+  },
+  {
+    "query": "gudang",
+    "file": "Purchasing/MS team notes.docx",
+    "label": "Paragraph 8",
+    "kind": "partial",
+    "reference": null
+  }
+]

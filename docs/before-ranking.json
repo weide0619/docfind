@@ -1,0 +1,133 @@
+{
+  "system": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "logical_cpus": 12,
+  "runs": [
+    {
+      "documents": 1000,
+      "misses": [
+        {
+          "query": "register",
+          "target": "Purchasing/EN team notes.docx",
+          "top5": [
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx"
+          ]
+        }
+      ],
+      "questions": 70,
+      "recall5": 0.9857142857142858,
+      "mrr": 0.9857142857142858,
+      "location_accuracy": 0.9857142857142858,
+      "cer": 0.0,
+      "wer": 0.0,
+      "ocr_char_errors": 0,
+      "ocr_chars": 490,
+      "ocr_word_errors": 0,
+      "ocr_words": 80,
+      "index_seconds": 10.03,
+      "docs_per_second": 99.66,
+      "database_bytes": 1314816,
+      "peak_rss_bytes": 477032448,
+      "cold_ms": [
+        1.25,
+        1.869,
+        4.439
+      ],
+      "hot_ms": [
+        0.247,
+        0.51,
+        3.852
+      ],
+      "update_ms": 6.4,
+      "freshness_ms": 1068.75
+    },
+    {
+      "documents": 5000,
+      "misses": [
+        {
+          "query": "register",
+          "target": "Purchasing/EN team notes.docx",
+          "top5": [
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx"
+          ]
+        }
+      ],
+      "questions": 70,
+      "recall5": 0.9857142857142858,
+      "mrr": 0.9857142857142858,
+      "location_accuracy": 0.9857142857142858,
+      "cer": 0.0,
+      "wer": 0.0,
+      "ocr_char_errors": 0,
+      "ocr_chars": 490,
+      "ocr_word_errors": 0,
+      "ocr_words": 80,
+      "index_seconds": 14.95,
+      "docs_per_second": 334.53,
+      "database_bytes": 5623808,
+      "peak_rss_bytes": 476418048,
+      "cold_ms": [
+        1.908,
+        2.535,
+        36.378
+      ],
+      "hot_ms": [
+        0.33,
+        0.761,
+        38.532
+      ],
+      "update_ms": 2.9,
+      "freshness_ms": 1082.72
+    },
+    {
+      "documents": 10000,
+      "misses": [
+        {
+          "query": "register",
+          "target": "Purchasing/EN team notes.docx",
+          "top5": [
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx",
+            "Operations/Parts register.xlsx"
+          ]
+        }
+      ],
+      "questions": 70,
+      "recall5": 0.9857142857142858,
+      "mrr": 0.9857142857142858,
+      "location_accuracy": 0.9857142857142858,
+      "cer": 0.0,
+      "wer": 0.0,
+      "ocr_char_errors": 0,
+      "ocr_chars": 490,
+      "ocr_word_errors": 0,
+      "ocr_words": 80,
+      "index_seconds": 22.52,
+      "docs_per_second": 444.0,
+      "database_bytes": 11063296,
+      "peak_rss_bytes": 476868608,
+      "cold_ms": [
+        1.469,
+        2.264,
+        62.182
+      ],
+      "hot_ms": [
+        0.269,
+        0.652,
+        69.122
+      ],
+      "update_ms": 6.45,
+      "freshness_ms": 1073.81
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+*.pdf binary
+*.xlsx binary
+*.docx binary
+*.png binary
+*.gif binary
+demo-data/** -text
